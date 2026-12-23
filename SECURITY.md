@@ -32,3 +32,17 @@ The web page and the JSON API use plain HTTP. The device password (`X-Password` 
 - Use the stick only in a trusted, WPA2/WPA3-protected WiFi network, never in an open or shared one.
 - Do not forward its ports to the internet; use a VPN for remote access.
 - Use a device password that you use nowhere else, and change it if it may have been exposed.
+
+### Known limitation: status data readable without a password
+
+`GET /api/status` and `GET /api/log` deliberately need no password, so that the web page and e.g. Home Assistant can read the data directly. Anyone who can reach the stick on your network can therefore read, among other things:
+
+- the vehicle identification number (VIN), odometer, fault codes and all live vehicle data
+- the CCU id (Bluetooth name `YCCU_…`)
+- the WiFi name (SSID), signal strength and IP address
+- the last 40 log events
+
+Passwords and the CCU passkey are not included, and changing settings always requires the device password. The web server does not check the `Host` header, so a malicious website opened in a browser on the same network could also read this data through DNS rebinding.
+
+- Use the stick only in a network where you trust all users and devices.
+- Remove the VIN, CCU id and SSID before you share API output or screenshots.

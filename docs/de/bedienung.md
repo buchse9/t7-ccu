@@ -54,6 +54,9 @@ nichts aus). Während der Einrichtung und beim Koppeln bleibt es an.
 
 Passwort = Header `X-Password: <Gerätepasswort>`.
 
+> **Hinweis:** `/api/status` und `/api/log` kann jeder im selben Netz ohne Passwort lesen, auch
+> Fahrgestellnummer, CCU-ID und WLAN-Name. Siehe [SECURITY.md](../../SECURITY.md).
+
 Beispiel für Home Assistant:
 
 ```yaml

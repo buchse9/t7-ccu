@@ -54,6 +54,9 @@ else). During setup and while pairing it stays on.
 
 Auth = header `X-Password: <device password>`.
 
+> **Note:** `/api/status` and `/api/log` can be read by anyone on the same network without a password, including
+> the VIN, CCU id and WiFi name. See [SECURITY.md](../../SECURITY.md).
+
 Example for Home Assistant:
 
 ```yaml
