@@ -1,0 +1,23 @@
+# PlatformIO / Python / build outputs
+.pio/
+.venv/
+__pycache__/
+*.pyc
+*.bin
+*.elf
+.cache/
+compile_commands.json
+
+# editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# secrets, local notes and captures (may contain addresses or keys)
+.env
+*.env
+secrets*
+*.local
+logs/
+*.log

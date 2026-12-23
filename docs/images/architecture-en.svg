@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 120" width="790" height="120" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+:root{--bg:#ffffff;--box:#f6f8fa;--bd:#d0d7de;--fg:#1f2328;--mut:#59636e;--acc:#0969da;--accbg:#ddf4ff}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--box:#161b22;--bd:#3d444d;--fg:#e6edf3;--mut:#9198a1;--acc:#4493f8;--accbg:#0c2d6b}}
+.box{fill:var(--box);stroke:var(--bd)} .acc{fill:var(--accbg);stroke:var(--acc)}
+.b{font-size:18px;font-weight:700;fill:var(--fg)} .s{font-size:13px;fill:var(--mut)}
+.l{font-size:13px;font-weight:600;fill:var(--acc)} .ar{stroke:var(--acc);stroke-width:2.5;fill:none}
+</style>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker></defs>
+<rect width="790" height="120" fill="var(--bg)"/>
+<rect x="10" y="20" width="200" height="80" rx="12" class="box"/>
+<text x="110.0" y="55" class="b" text-anchor="middle">Ténéré 700</text>
+<text x="110.0" y="78" class="s" text-anchor="middle">CCU</text>
+<rect x="295" y="20" width="200" height="80" rx="12" class="acc"/>
+<text x="395.0" y="55" class="b" text-anchor="middle">StickS3</text>
+<text x="395.0" y="78" class="s" text-anchor="middle">display</text>
+<rect x="580" y="20" width="200" height="80" rx="12" class="box"/>
+<text x="680.0" y="55" class="b" text-anchor="middle">Phone / PC</text>
+<text x="680.0" y="78" class="s" text-anchor="middle">web page · Home Assistant</text>
+<path d="M 216 60 H 287" class="ar" marker-end="url(#m)"/>
+<text x="252.5" y="50" class="l" text-anchor="middle">Bluetooth</text>
+<path d="M 501 60 H 572" class="ar" marker-end="url(#m)"/>
+<text x="537.5" y="50" class="l" text-anchor="middle">WiFi</text>
+</svg>
